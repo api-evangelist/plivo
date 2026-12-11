@@ -125,6 +125,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Plivo Agentic Access](https://apis.io/agentic-access/plivo/plivo-agentic-access/)
 
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/plivo/plivo-account/)
+- [AccountUpdate](https://apis.io/schemas/plivo/plivo-account-update/)
+- [ApiAck](https://apis.io/schemas/plivo/plivo-api-ack/)
+- [Message](https://apis.io/schemas/plivo/plivo-message/)
+- [MessageCreate](https://apis.io/schemas/plivo/plivo-message-create/)
+- [MessageCreateResponse](https://apis.io/schemas/plivo/plivo-message-create-response/)
+- [MessageList](https://apis.io/schemas/plivo/plivo-message-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Plivo Context](https://apis.io/jsonld/plivo/plivo-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -135,11 +153,19 @@ Postman and Open Collection request collections.
 - [Plivo Account API](https://apis.io/collections/plivo/postman-plivo-account-api/)
 - [Plivo Account Message API](https://apis.io/collections/plivo/postman-plivo-message-api/)
 
-#### Governance rules (1)
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Plivo Account Api Phrasing Overlay](https://apis.io/overlays/plivo/plivo-account-api-phrasing-overlay/)
+- [Plivo Message Api Phrasing Overlay](https://apis.io/overlays/plivo/plivo-message-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Plivo — asyncapi rules](https://apis.io/rules/plivo/plivo-asyncapi-spectral-rules/)
+- [Plivo API Rules](https://apis.io/rules/plivo/plivo-rules/)
 
 #### Security (3)
 
@@ -173,28 +199,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.plivo.com/)
 - [Documentation](https://www.plivo.com/docs/)
-- [Getting started](https://www.plivo.com/docs/getting-started/)
-- [API reference](https://www.plivo.com/docs/sms/api/)
+- [Getting started](https://plivo.com/docs/voice-agents/sip-trunking/getting-started/your-first-agent-call)
+- [API reference](https://www.plivo.com/docs/voice/sdk/browser/reference/)
 - [Pricing](https://www.plivo.com/pricing/)
 - [Changelog](https://www.plivo.com/changelog/)
 - [Blog](https://www.plivo.com/blog/)
+- [Security](https://www.plivo.com/security/)
+- [Compliance](https://www.plivo.com/security/)
+- [Terms of service](https://www.plivo.com/legal/tos/)
+- [Privacy policy](https://www.plivo.com/legal/privacy/)
 - [GitHub](https://github.com/plivo)
 - [Status](https://status.plivo.com/)
 
 ## API Evangelist rating
 
-**Kin Score 38.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.3 |
-| Contract quality | 54.8 |
+| Discoverability | 55.0 |
+| Contract quality | 59.3 |
 | Contract governance | 13.6 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 32.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 22.1** — agent-aware
+**Agent readiness 25.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,7 +237,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -217,8 +247,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.2** — Telecommunications
+**Regulatory alignment 9.2** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/plivo/](https://apis.io/providers/plivo/).
 
