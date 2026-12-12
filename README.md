@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Plivo is a global communications platform offering programmable Voice, Messaging (SMS/MMS/WhatsApp), SIP Trunking, Verify, and Lookup APIs, plus an AI Voice Agent platform. The HTTP API is available at https://api.plivo.com/v1/ with HTTP Basic Auth using Auth ID and Auth Token credentials.
+Plivo is a global communications platform that enables developers to embed voice calling, SMS, MMS, WhatsApp messaging, SIP trunking, phone number verification, and lookup services into their applications. It provides a robust HTTP API with comprehensive documentation, supporting features such as AI‑driven voice agents, call control, conference management, and media handling. Plivo’s services are delivered via a secure, scalable cloud infrastructure, offering flexible pricing and extensive SDKs for multiple programming languages.
 
 **Areas:** Communications · CPaaS · Voice · SMS · Messaging · WhatsApp · SIP Trunking · Verify · Telecommunications · Real-Time
 
@@ -202,6 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://plivo.com/docs/voice-agents/sip-trunking/getting-started/your-first-agent-call)
 - [API reference](https://www.plivo.com/docs/voice/sdk/browser/reference/)
 - [Pricing](https://www.plivo.com/pricing/)
+- [Support](https://help.plivo.com/)
 - [Changelog](https://www.plivo.com/changelog/)
 - [Blog](https://www.plivo.com/blog/)
 - [Security](https://www.plivo.com/security/)
